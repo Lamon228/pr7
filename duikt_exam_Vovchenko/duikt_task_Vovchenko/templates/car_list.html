@@ -1,0 +1,14 @@
+<div class="container">
+    <h1>Car Information</h1>
+    <div>
+        <h2>Cars List</h2>
+        <ul>
+            {% for car in cars %}
+                <li>
+                    <span class="car-make">{{ car.CAR_BRAND.BRAND_NAME }} {{ car.CAR_NAME }} ({{ car.CAR_MODEL }})</span>
+                    - <span class="car-details">${{ car.CAR_PRICE }}</span>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
